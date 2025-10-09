@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Third-year Computer Science student at Warsaw University of Technology<br>📚 In the process of completing the IBM Data Science Certificate<br>💜 Actively improving my knowledge in Data Science and Machine Learning
+🎓 Third-year Computer Science student at Warsaw University of Technology<br>📚 IBM Data Science Certificate<br>💜 Actively improving my knowledge in Data Science and Machine Learning
 
 
 ## 🌐 Socials:
